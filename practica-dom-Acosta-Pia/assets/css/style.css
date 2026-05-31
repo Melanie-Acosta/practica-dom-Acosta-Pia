@@ -1,5 +1,7 @@
 body {
-    background-color: rgba(232, 35, 94, 0.894);
+    background-color: rgba(186, 35, 232, 0.894);
     font-family: calibri;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 20px;
 }
-
